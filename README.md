@@ -16,4 +16,4 @@ The App operates completely offline. Ambient soundscapes are bundled inside the 
 FocusFlow contains no ads and no third-party tracking or analytics SDKs.
 
 5. Contact
-If you have questions about this Privacy Policy, contact: your-luckyj242006@gmail.com
+If you have questions about this Privacy Policy, contact: your-luckyj242006@gmail.com/PRIVACY_POLICY
